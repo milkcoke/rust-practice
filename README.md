@@ -23,6 +23,7 @@ $ cargo build # build only
 $ cargo run # build and run
 $ cargo check # only compile
 $ cargo update # Update the dependencies
+$ cargo docs --open # Open the local repository documentation
 ```
 
 ## Dependencies
