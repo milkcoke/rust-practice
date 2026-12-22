@@ -135,3 +135,42 @@ Primitive 는 값의 복사 (Copy) 가 일어나므로 move 가 일어나지 않
 - primitive
 - primitive 로만 구성된 튜플 e.g. `(i32, i32)` 가능, `(i32, String)` 불가능.
 
+
+# Struct
+
+
+#### Immutable or mutable overall
+구조체의 일부만 mutable 로 변경하는 것은 불가능하다.
+```rust
+let user1 = Uesr {
+    active: true,
+    name: String::from("user one"),
+    sign_in_count: 23
+}
+
+user1.sign_in_count = 24; // Cannot assign a new value to `field of immutable binding`
+
+struct User {
+    active: bool,
+    name: String,
+    sign_in_count: u64
+}
+```
+
+## Rest `..` expression
+
+```rust
+let user2 = User {
+    active: false,
+    ..user1
+};
+println!("{}", user2.active);
+```
+
+이 구조체 업데이트 문법은 `=` 을 내부적으로 사용한다. 따라서 데이터 이동 (move) 이 발생한다. \
+`user2` 생성 후에는 `user1` 을 더 이상 사용 할 수 없다. \
+`user1` 의 username 필드의 `String` 이 `user2` 로 이동하기 때문이다
+
+![Reference move](/assets/reference_move.png)
+
+## Tuple struct
