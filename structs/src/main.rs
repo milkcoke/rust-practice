@@ -31,3 +31,7 @@ struct User {
 struct Color(i32, i32, i32);
 struct Point(i32, i32, i32);
 struct AlwaysEqual; // Unit struct
+struct Rectangle {
+    width: u32,
+    height: u32
+}

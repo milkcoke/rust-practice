@@ -63,10 +63,160 @@ Compiler introspect the ownership for memory management.
 이 모든게 소유권 운영 목적이다.
 
 ## Ownership Policy
-
 - 러스트에서 각 값은 소유자(Owner)가 정해져있다.
 - 한 값의 소유자는 동시에 여럿 존재할 수 없다.
 - 소유자가 스코프 밖으로 벗어날 때, 값은 버려진다.
+
+## Assignment, parameter, return 
+소유권 규칙
+- Copy trait (i32, bool, char): 값을 복사하여 원본도 사용 가능 
+- 그 외 (String, Vec 등) : 소유권 이동(move) 하고 원본은 사용 불가
+- 힙에 데이터를 갖는 변수가 스코프를 벗어나면, 사전에 해당 데이터 해제 `drop()`
+- move 된 변수는 스코프를 벗어나도 `drop()` 할게 없음
+
+#### example code
+```rust
+fn main() {
+    let s1 = gives_ownership(); // 함수 반환값을 s1 로 move
+    let s2 = String::from("hello") // s2가 scope 내로 진입
+    let s3 = takes_and_gives_back(s2); // 
+} // drop() 호출로 s3, s1 정리. s2 는 진작에 takes_and_gives_back(s2) 호출에서 move 되어 drop 대상 아님
+
+fn takes_and_gives_back(a_string: String) -> String { // a_string  스코프로 진입
+    a_string // a_string 반환하며 호출자 함수로 이동(move)
+}
+```
+
+## Reference and Borrow
+
+|Rule | Solve|
+|-----|--------|
+|참조는 원본보다 오래 살 수 없다 | 해제된 메모리를 가리키는 Dangling pointer|
+| `&T` (immutable reference) 는 다수 생성 가능, `&mut T` mutable reference 는 하나만 가능, `&T` 와 동시 생성 불가 | 읽는 값이 도중에 바뀌는 문제, Data Race|
+|빌린 쪽은 값을 move 또는 drop 할 수 없다 | Double Free|
+
+Q. Call by value 로 COPY 만하나? COPY 가 곧 borrow (대여) 인가?
+A. Call by value 맞다. `&String` 은 `Copy` 타입이다. \
+그러나 COPY 가 곧 borrow 를 의미하진 않는다. borrow 는 주소값에 컴파일러가 강제하는 규칙이 붙은 것이다.
+
+
+#### Reference example
+```rust
+fn main() {
+    let s1 = String::from("hello");
+    let length = calculate_length(&s1);
+}
+fn calculate_length(s: &String) -> usize {
+    s.len()
+} // 스코프를 벗어나지만 소유하지 않으므로 drop() 할 것도 없다.
+```
+
+엠퍼센드 `&` 기호가 참조자를 나타낸다. \
+소유권을 가져오지 않고 참조할 수 있게한다.
+
+이처럼 참조자를 만드는 행위를 대여 (borrow) 라고한다.
+
+`&`, `&mut` 참조를 만드는 행위가 곧 borrow 다.
+
+#### mutable reference
+가변 참조자는 최대 1개만 만들 수 있다.
+```rust
+let mut s = String::from("hello");
+let r1 = &mut s; // 성공
+let r2 = &mut s; // 실패
+```
+
+```error
+eror[E0499]: cannot borrow `s` as mutable more than once at a time
+r1 --- first mutable borrow occurs here
+r2 = second mutable borrow occurs here
+```
+
+이 에러는 `s`를 가변으로 두 번 이상 빌려올 수 없기 때문에 코드가 유효하지 않다고 말해준다.
+
+#### Why?
+왜 mutable reference 는 1개로 제한했을까?
+
+Data Race 를 방지하기 위함이다.
+- 둘 이상 포인터가 동시에 같은 데이터에 접근한다.
+- 포인터 중 하나 이상이 데이터 쓰기 작업을 시행한다.
+- 데이터 접근 동기화 매커니즘이 없다.
+이 3가지 조건을 만적하면 Data Race 가 발생할 수 있다. \
+Data Race 는 정의하지 않은 동작을 일으키며, 런타임 추적 진단 및 수정이 어렵다. 
+
+Rust 에서는 애초에 mutable reference 생성 개수를 1개로 제한함으로써 , Data Race 를 방지한다.
+
+#### immutable + mutable
+
+```rust
+let s = String::from("Hello");
+let s1 = &s;
+let s2 = &s;
+let s3 = &mut s3; // Problem, mutable borrow occurs here
+```
+![mutable immutable](/assets/immutable_mutable.png)
+
+immutable reference 가 있는 동안 mutable reference 를 생성하는 것도 불가하다.
+
+immutable reference 사용자 측에서는 중간에 값 변경을 예상하지 않기 때문이다. \
+반면, 데이터를 읽기만 하는 기능으로는 다른 값에 영향을 주지 않으므로 여러 immutable reference 생성은 가능하다.
+
+Reference 는 정의 지점에서 시작하여 마지막으로 사용된 부분까지 유효하다. \
+다음 코드는 불변 참조자가 마지막으로 사용되는 `println!` 이후 가변 참조자 정의가 있으므로 컴파일 에러가 발생하지 않는다.
+
+```rust
+let mut s = String::from("hello");
+
+let r1 = &s;
+let r2 = &s;
+println!("{} and {}", r1, r2);
+
+let r3 = &mut s; // No problem
+println!("{}", r3);
+```
+immutable `r1`, `r2` 스코프는 `println!` 함수에서 종료된다. \
+`println!` 은 mutable reference 생성 전에 호출되고 스코프 종료되므로 문제가 없다.
+
+러스트 컴파일러가 코드에 숨어있는 버그를 런타임이 아닌 컴파일 타임에 일찌감찌 찾아내어 \
+어느 부분이 문제인지 정확히 집어주는 기능이다. 동시성 문제를 해결하기 위해 컴파일타임에 엄격한 제한을 건 설계다.
+
+
+### Dangling Pointer
+메모리를 가리키는 포인터가 남아있는 상황에서 일부 메모리를 해제하여 다른 객체가 할당받을 지도 모르는 메모리를 참조하게 된 포인터 
+
+```rust
+fn main() {
+    let reference_to_nothing = dangle();
+}
+
+fn dangle() -> &String {
+    let s = String::from("hello");
+    &s
+}
+```
+
+```error
+This function's return type contains a borrowed value (`&String`). 
+But there is no value for it to be borrowed from
+```
+
+`s` 는 `dangle` 함수에서 생성됐기 때문에, 함수가 종료될 때 할당 해제된다. \
+하지만 코드에서는 `&s` 를 반환하려 했고 유효하지 않은 `String` 을 가리키는 참조자를 반환하는 행위라 에러가 발생한다.
+
+따라서 이런 경우엔 `String` 을 직접 반환해야한다.
+
+```rust
+fn no_dangle() -> String {
+  let  s = String::from("hello");
+  s
+}
+```
+
+소유권이 이동하고, 할당 해제되지도 않는다.
+
+## Slice
+
+
 
 ## Memory Allocation
 
@@ -112,6 +262,7 @@ Double Free (중복 해제) 에러가 발생한다. \
 최신 Reference 가 Scope 를 벗어날 때 자신의 메모리를 해제한다.
 
 ![s1_s2](/assets/s1_s2.svg)
+
 
 ### Primitive
 

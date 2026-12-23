@@ -3,17 +3,22 @@ fn main() {
     // 2. 유효기간은 스코프 밖으로 벗어나기 전까지다.
     let str = "hello"; // literal, fixed size
 
-    // let mut s = String::from("hello"); // Heap, 필요한 만큼 Heap 메모리 할당 요청
 
-    let s1 = String::from("hello");
-    let (s2, len) = calculate_length(s1);
+    let mut s = String::from("hello");
+    let a = &mut s;
+    let b = a;
 
-    println!("The length of '{}' is {}.", s2, len);
+    a.push('!');
+    b.push('?');
+
 
 }
 
+// & means reference
+fn calculate_length(s: &String) -> usize {
+    s.len()
+}
 
-fn calculate_length(s: String) -> (String, usize) {
-    let length = s.len();
-    (s, length)
+fn change(some_string: &mut String) {
+    some_string.push_str(", world");
 }
