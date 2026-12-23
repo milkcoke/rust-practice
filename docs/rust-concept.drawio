@@ -1,0 +1,184 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="5glORlDjlj8ldrhLGmor">
+    <mxGraphModel dx="1985" dy="1244" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="uBxami-88BbhzNlNxRsF-81" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;opacity=50;glass=1;fontFamily=AppleSDGothicNeoM00;" value="" vertex="1">
+          <mxGeometry height="165" width="470" x="1130" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-4" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-8" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=AppleSDGothicNeoM00;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" target="uBxami-88BbhzNlNxRsF-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-5" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-8" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=AppleSDGothicNeoM00;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="uBxami-88BbhzNlNxRsF-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-6" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-8" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=AppleSDGothicNeoM00;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" target="uBxami-88BbhzNlNxRsF-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-7" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="uBxami-88BbhzNlNxRsF-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-72" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-8" style="shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="uBxami-88BbhzNlNxRsF-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;fontSize=18;" value="Rust" vertex="1">
+          <mxGeometry height="60" width="120" x="670" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-10" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-11" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=2;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fontFamily=AppleSDGothicNeoM00;" target="uBxami-88BbhzNlNxRsF-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;" value="Package &amp;amp; Dependency" vertex="1">
+          <mxGeometry height="60" width="120" x="670" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="Cargo" vertex="1">
+          <mxGeometry height="60" width="120" x="670" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;opacity=50;glass=1;fontFamily=AppleSDGothicNeoM00;" value="" vertex="1">
+          <mxGeometry height="360" width="533" x="60" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-21" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-22" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=AppleSDGothicNeoM00;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" target="uBxami-88BbhzNlNxRsF-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;" value="Proxy&lt;div&gt;Pattern&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;" value="Concurrent&lt;div&gt;Collections&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="Collections.&lt;div&gt;synchronizedXxx&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="290" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="Concurrent&lt;div&gt;HashMap&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="423" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="CopyOnWrite&lt;div&gt;ArraySet&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="123" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="Concurrent&lt;div&gt;SkipListSet&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="123" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="Concurrent&lt;div&gt;SkipListMap&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="423" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="CopyOnWrite&lt;div&gt;ArrayList&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="273" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="Concurrent&lt;div&gt;LinkedQueue&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="193" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="Concurrent&lt;div&gt;LinkedDeque&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="343" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="ArrayBlocking&lt;div&gt;Queue&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="123" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="LinkedBlocking&lt;div&gt;Queue&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="123" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="PriorityBlocking&lt;div&gt;Queue&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="273" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="Synchronous&lt;div&gt;Queue&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="423" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="Delay&lt;div&gt;Queue&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="423" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-37" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontFamily=AppleSDGothicNeoM00;" value="Non-Blocking" vertex="1">
+          <mxGeometry height="30" width="90" x="198" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-38" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontFamily=AppleSDGothicNeoM00;" value="Non-Blocking" vertex="1">
+          <mxGeometry height="30" width="90" x="348" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-39" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-19" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=1.004;entryY=0.633;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.644;exitDx=0;exitDy=0;exitPerimeter=0;fontFamily=AppleSDGothicNeoM00;" target="uBxami-88BbhzNlNxRsF-19" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="63" y="700" as="sourcePoint" />
+            <mxPoint x="113" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-40" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontColor=#FF0000;fontFamily=AppleSDGothicNeoM00;fontSize=13;" value="&lt;font&gt;Blocking&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="283" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-41" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-42" style="shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=default;autosize=1;resizable=0;endArrow=none;startFill=0;" target="uBxami-88BbhzNlNxRsF-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;" value="Ownership" vertex="1">
+          <mxGeometry height="60" width="120" x="837" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-43" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-44" style="shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=default;autosize=1;resizable=0;endArrow=classic;" target="uBxami-88BbhzNlNxRsF-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;" value="DtataType" vertex="1">
+          <mxGeometry height="60" width="120" x="990" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;fontColor=#333333;" value="Primitive" vertex="1">
+          <mxGeometry height="60" width="120" x="1170" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;fontColor=#333333;" value="Reference (MOVE)" vertex="1">
+          <mxGeometry height="60" width="120" x="1170" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-49" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-44" style="shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=default;autosize=1;resizable=0;endArrow=classic;" target="uBxami-88BbhzNlNxRsF-48">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1127" y="410" as="sourcePoint" />
+            <mxPoint x="1160" y="345" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-65" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;" target="uBxami-88BbhzNlNxRsF-70" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-66" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-67" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" target="uBxami-88BbhzNlNxRsF-69">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-67" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;" value="D" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-68" edge="1" parent="1" source="uBxami-88BbhzNlNxRsF-8" style="shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=AppleSDGothicNeoM00;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="uBxami-88BbhzNlNxRsF-67">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="310" as="sourcePoint" />
+            <mxPoint x="650" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-69" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;fontColor=#333333;" value="ThreadLocal" vertex="1">
+          <mxGeometry height="60" width="120" x="293" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;fontColor=#333333;" value="ScopedValue" vertex="1">
+          <mxGeometry height="60" width="120" x="293" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-73" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="Struct" vertex="1">
+          <mxGeometry height="40" width="100" x="1330" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-74" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="uint" vertex="1">
+          <mxGeometry height="40" width="100" x="1330" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="int" vertex="1">
+          <mxGeometry height="40" width="100" x="1460" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-76" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="String" vertex="1">
+          <mxGeometry height="40" width="100" x="1330" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-77" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="bool" vertex="1">
+          <mxGeometry height="40" width="100" x="1330" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-78" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="char" vertex="1">
+          <mxGeometry height="40" width="100" x="1460" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-79" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="Tuple" vertex="1">
+          <mxGeometry height="40" width="100" x="1330" y="303" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-80" parent="1" style="rounded=0;whiteSpace=wrap;html=1;imageWidth=24;imageAspect=1;strokeColor=#666666;fillColor=#f5f5f5;fontColor=#333333;fontFamily=AppleSDGothicNeoM00;" value="Array" vertex="1">
+          <mxGeometry height="40" width="100" x="1460" y="303" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-83" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;" value="Trait" vertex="1">
+          <mxGeometry height="60" width="120" x="990" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-84" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;fontColor=#333333;" value="Copy Trait" vertex="1">
+          <mxGeometry height="60" width="120" x="1170" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="uBxami-88BbhzNlNxRsF-85" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=none;fontFamily=AppleSDGothicNeoEB00;fontColor=#333333;" value="Move Trait" vertex="1">
+          <mxGeometry height="60" width="120" x="1170" y="620" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
