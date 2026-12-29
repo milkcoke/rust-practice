@@ -454,3 +454,69 @@ impl Rectangle {
 함수 호출 방법은 `Rectangle::square(3)`  처럼 구조체명에 `::` 를 붙여 호출한다.
 
 > 위 `sqaure`는 딱 정적 팩토리 메소드라고 보면된다.
+
+# Enum
+```rust
+enum IpAddr {
+    V4(u8, u8, u8, u8),
+    V6(String)
+}
+
+let home = IpAddr::V4(127,0,0,1);
+let loopback = IpAddr::V6(String::from("::1"));
+```
+열거형의 각 베리언트에 데이터타입을 추가하여 생성자를 자동 정의할 수 있다.
+
+열거형이 구조체와 다른 점은 모든 베리언트가 `Message` 타입으로 묶인다는 것이다.
+
+## Why design
+Rust 는 왜 enum 을 이렇게 유연하게 설계 했을까?
+
+### (1) 유효한 생성자 강제
+```java
+class Payment {
+  String status;
+  Instant paidAt;
+  // 성공이라도 failReason 있는 조합 가능
+  String failReason;
+}
+```
+
+```rust
+enum Payment {
+    Pending,
+    Paid { paid_at: u64 },
+    Failed { reason: String },
+}
+```
+enum 에 베리언트별로 서로 다른 생성자를 정의하여 유효한 객체 생성을 강제
+
+### (2) null 과 예외처리 강제
+```rust
+enum Option<T> { None, Some(T) } // 지옥의 null 박멸
+enum Result<T, E> { OK(T), Err(E) } // 지옥의 예외 박멸
+```
+`match` 키워드와 함께 사용하여 모든 경우를 강제하니 NPE, 처리하지 않은 에러를 컴파일 단계에서 잡는다.
+
+## match
+```rust
+    let dice_roll = 9;
+    match dice_roll {
+        3 => println!("add fancy hat"),
+        7 => println!("remove fancy hat"),
+        // other => println!("move player: {}", other),
+    }
+```
+`match` 는 하나라도 조건을 빼먹으면 컴파일 에러를 낸다.
+
+![match](/assets/non_exhaustive.png)
+
+값 바인딩이 필요하지 않다면 `_` 를 사용할 수 있다. \
+```rust
+    let dice_roll = 9;
+    match dice_roll {
+        3 => add_fancy_hat(),
+        7 => remove_fancy_hat(),
+        _ => reroll(),
+    }
+```
