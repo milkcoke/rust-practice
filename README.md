@@ -411,3 +411,46 @@ println!("{}", user2.active);
 ![Reference move](/assets/reference_move.png)
 
 ## Tuple struct
+
+## method
+```rest
+struct Rectangle {
+    width: u32,
+    height: u32
+}
+
+impl Rectangle {
+    fn area(&self) -> u32 {
+        self.width * self.height
+    }
+  }
+```
+
+메소드를 추가하는 방법은 `impl`  블록을 만드는 것이다. \
+`area` 메소드 추가시 `rectangle: &Rectangle` 대신 `self` 를 사용한다.
+
+`&self` 는 실제로는 `self: &Self` 를 줄인 것이다. \
+`&self` 선택 이유는 immutable reference 사용으로 충분하기 때문이다.
+
+
+### constructor
+
+Rust 에는 `new` 키워드가 없다.
+
+```rust
+impl Rectangle {
+    fn square(size: u32) -> Self {
+        Self {
+            width: size,
+            height: size
+        }
+    }
+}
+```
+
+`square` 라는 생성자를 정의했다.  \
+반환 타입 및 함수 본문의 `Self` 키워드는 `impl` 키워드 뒤에 적혀있는 타입 `Rectangle` 을 의미한다
+
+함수 호출 방법은 `Rectangle::square(3)`  처럼 구조체명에 `::` 를 붙여 호출한다.
+
+> 위 `sqaure`는 딱 정적 팩토리 메소드라고 보면된다.
