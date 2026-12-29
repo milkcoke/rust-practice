@@ -520,3 +520,41 @@ enum Result<T, E> { OK(T), Err(E) } // 지옥의 예외 박멸
         _ => reroll(),
     }
 ```
+
+### if let
+`if let` 은 하나의 패턴만 매칭시키고 나머지는 무시하도록 하는 Syntactic Sugar 기법이다. 
+
+```rust
+let mut count = 0;
+match coin {
+    Coin::Quarter(state) => println!("State quarter from {:?}!", state),
+    _ => count += 1,
+}
+```
+단 하나의 패턴만 검사하기 때문에 모든 조건에 대한 엄격한 검사는 생략된다. \
+왠만하면 `enum` + `match` 를 우선 사용하라. 컴파일러가 안전성을 보장한다.
+
+또는 `if let ~ eles` 도 사용 가능하다.
+
+```rust
+let mut count = 0;
+if let Coin::Quarter(state) = coin {
+    println!("State quarter from {:?}!", state);
+} else {
+    count += 1;
+}
+```
+
+#### 실전 사례
+`Option`, `Result` 에서 한 쪽만 처리할 때 자주 사용한다.
+
+```rust
+// user 값이 있을 때만 
+if let Some(user) = users.get(&id) {
+    println!("{}", user.name);
+}
+// 실패했을 때만
+if let Err(e) = send(&record) {
+    eprintln!("send failed: {e}");
+}
+```
