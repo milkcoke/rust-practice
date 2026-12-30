@@ -1,7 +1,5 @@
 
 
-# Project Structure
-
 ## Syntax
 Rust uses 4 spaces instead of tab
 
@@ -556,3 +554,5 @@ if let Err(e) = send(&record) {
     eprintln!("send failed: {e}");
 }
 ```
+
+# Module System
