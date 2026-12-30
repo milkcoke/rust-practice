@@ -413,7 +413,7 @@ println!("{}", user2.active);
 ## Tuple struct
 
 ## method
-```rest
+```rust
 struct Rectangle {
     width: u32,
     height: u32
@@ -421,9 +421,9 @@ struct Rectangle {
 
 impl Rectangle {
     fn area(&self) -> u32 {
-        self.width * self.height
+        self.width * self.height 
     }
-  }
+}
 ```
 
 메소드를 추가하는 방법은 `impl`  블록을 만드는 것이다. \
@@ -466,8 +466,6 @@ let home = IpAddr::V4(127,0,0,1);
 let loopback = IpAddr::V6(String::from("::1"));
 ```
 열거형의 각 베리언트에 데이터타입을 추가하여 생성자를 자동 정의할 수 있다.
-
-열거형이 구조체와 다른 점은 모든 베리언트가 `Message` 타입으로 묶인다는 것이다.
 
 ## Why design
 Rust 는 왜 enum 을 이렇게 유연하게 설계 했을까?
@@ -534,7 +532,7 @@ match coin {
 단 하나의 패턴만 검사하기 때문에 모든 조건에 대한 엄격한 검사는 생략된다. \
 왠만하면 `enum` + `match` 를 우선 사용하라. 컴파일러가 안전성을 보장한다.
 
-또는 `if let ~ eles` 도 사용 가능하다.
+또는 `if let ~ else` 도 사용 가능하다.
 
 ```rust
 let mut count = 0;
